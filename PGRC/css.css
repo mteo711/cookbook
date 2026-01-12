@@ -1,0 +1,158 @@
+/*PAGNIA REGISTRAZIONE*/
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.bg-image {
+  min-height: 100vh; /* Altezza minima pari alla viewport */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("sfondo2.jpg") center center/cover no-repeat; /* Aggiungi il tuo sfondo qui */
+}
+
+.mask {
+  overflow-y: auto; /* Abilita lo scrolling verticale all'interno della mask */
+  height: 100%; /* Altezza al 100% per coprire l'intera finestra */
+}
+.container {
+  height: 100%; /* Altezza al 100% per coprire l'intera finestra */
+}
+.card {
+  margin-top: 10px; /* Spazio aggiuntivo sopra la card */
+  border-radius: 15px;
+  border-color: black;
+  border-width: 2px;
+  margin-bottom: 10px;
+}
+
+.card-body {
+  padding: 20px; /* Padding aggiunto al card-body per migliorare la leggibilità */
+}
+
+.text-uppercase {
+  margin-top: 30px; /* Margin-top aggiunto al titolo per spaziatura dal bordo superiore */
+}
+
+/* colore bordi input */
+[id*="campo"] {
+  border: 1px solid #000000; /* Bordo nero */
+}
+
+/* Stile per navbar */
+.navbar .nav-link {
+  margin-right: 10px;
+}
+
+/* Stile per la search bar */
+.navbar .form-inline {
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .form-inline .btn {
+  margin-left: 5px;
+}
+/*FINE PAGINA REGISTRAZION*/
+.navbar {
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* Assicura che la navbar sia sopra al contenuto */
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* Orienta gli elementi in colonna */
+  height: calc(
+    100vh - 56px
+  ); /* Altezza della viewport meno l'altezza della navbar */
+  color: black; /* Colore del testo */
+  text-align: center; /* Allinea il testo al centro */
+  font-size: 2rem; /* Dimensione del carattere */
+  line-height: 1.5; /* Altezza della riga per spaziatura tra le righe */
+}
+
+.btn-container {
+  margin-top: 70px; /* Sposta il bottone più in basso */
+}
+
+#nomeUtente {
+  display: block;
+  text-align: center;
+  font-size: 40px; /* Dimensione del testo, puoi modificarla a tuo piacimento */
+  margin-bottom: 20px; /* Spazio inferiore per separarlo dal link di logout */
+}
+
+#Logout {
+  color: red;
+  align-items: baseline;
+  flood-color: red;
+}
+
+#tabellaRicette {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #ffffff;
+}
+
+#tabellaRicette th,
+#tabellaRicette td {
+  border: 1px solid #dddddd;
+  padding: 12px;
+  text-align: left;
+}
+
+#cercaInput {
+  border-color: black;
+  width: 100%;
+}
+
+.bg-image #registrazionericettario,
+#cercaricetta {
+  color: red !important;
+  font-weight: 500 !important;
+  font-size: 25px;
+  margin-bottom: 35px !important;
+  text-align: center !important;
+}
+
+#tabellaRicettarioPersonale td {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+#tabellaRicettarioPersonale {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#tabellaRicettarioPersonale tr {
+  border-bottom: 3px solid #bca2a2;
+}
+
+#rimuoviricetta {
+  margin-top: 5px;
+}
+
+#tabellaRecensioni {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-top: 1px solid black;
+}
+
+#nome {
+  display: block;
+  text-align: center;
+  font-size: 40px; /* Dimensione del testo, puoi modificarla a tuo piacimento */
+  margin-bottom: 20px; /* Spazio inferiore per separarlo dal link di logout */
+}
